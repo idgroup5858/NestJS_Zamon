@@ -20,6 +20,7 @@ import { EmployeeModule } from './employee/employee.module';
 import { ScheduleModule } from '@nestjs/schedule';
 import { TuitionReminderModule } from './tuition_reminder/tuition_reminder.module';
 import { AiChatModule } from './ai_chat/ai_chat.module';
+import { ReportModule } from './report/report.module';
 
 @Module({
   imports: [UserModule, DatabaseModule,
@@ -44,7 +45,8 @@ import { AiChatModule } from './ai_chat/ai_chat.module';
     EmployeeModule,
     ScheduleModule.forRoot(),
     TuitionReminderModule,
-    AiChatModule
+    AiChatModule,
+    ReportModule
   ],
   controllers: [AppController],
   providers: [AppService],
